@@ -148,6 +148,8 @@ h1, h2, h3 { font-weight: 500; letter-spacing: -.035em; }
 .batch.on .lens, .batch.on .hl { opacity: 1; transform: none; }
 .batch-key { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; font-size: .84rem; color: var(--ink-3); }
 .batch-key b { font-weight: 500; color: var(--ink); border: 1px solid var(--line); padding: 2px 10px; }
+.card-video video, .card-pair img { display: block; width: 100%; height: auto; background: #111; }
+.card-stack { margin-top: 18px; }
 .matrix { display: grid; grid-template-columns: 96px 1fr; gap: 14px; }
 .matrix-rows { display: grid; grid-template-rows: repeat(5, 1fr); }
 .matrix-rows span { display: flex; align-items: center; justify-content: flex-end; text-align: right; }
@@ -569,6 +571,22 @@ footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wr
         <img src="work/dd-110.webp" alt="Grid of 110 delivered dog toy images: 22 toys across, five shot types down" width="2816" height="800" loading="lazy">
       </div>
     </div>
+
+    <div class="subhead rv" style="margin-top:88px">
+      <h4>5,000+ images for 6 brands, <em>checked one by one</em></h4>
+      <p>The whole job in 58 seconds: supplier photo in, finished image out, the batch, the check that catches mistakes, and a Black Friday ad from the same system.</p>
+    </div>
+    <div class="card-video rv">
+      <video src="work/card-01.mp4" poster="work/card-01-poster.webp" width="1920" height="1080" controls muted playsinline preload="none"></video>
+    </div>
+    <div class="subhead rv">
+      <h4>Same system, <em>Black Friday ads</em></h4>
+      <p>Supplier photo in, finished static ad out. Brand hidden.</p>
+    </div>
+    <div class="card-pair rv">
+      <img src="work/bfcm-pair.webp" alt="Left: plain supplier photo of a blue one-gallon water filter bag. Right: the finished Black Friday ad, the bag hanging in a forest with a camper drinking from it and a 20 dollars off badge" width="1600" height="981" loading="lazy">
+    </div>
+    <p class="card-stack label muted">Built with Claude Code, AI image models, Python (batch runner and review tool) and written prompt rules per brand</p>
 
     <div class="subhead rv" style="margin-top:88px">
       <h4>Same process, other categories</h4>
